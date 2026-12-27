@@ -1,0 +1,6 @@
+{
+  "name": "RBSS Power Gym",
+  "description": "Professional Gym Management System PWA for RBSS Power Gym — manage members, trainers, memberships, UPI payments, QR attendance, workout & diet plans, and Excel-ready reports.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
